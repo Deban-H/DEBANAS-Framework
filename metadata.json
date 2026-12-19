@@ -1,0 +1,6 @@
+{
+  "name": "DEBANAS Lab — 7-Layer LLM Verification Workbench",
+  "description": "Interactive 7-layer verification-oriented architecture prototype, 100-prompt experimental benchmark suite, and empirical evaluation workbench for the DEBANAS paper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
